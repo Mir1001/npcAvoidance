@@ -1,0 +1,29 @@
+apply plugin: 'application'
+
+sourceSets.main.resources.srcDirs += [rootProject.file('assets').path]
+sourceCompatibility = 17
+eclipse.project.name = appName + '-lwjgl3'
+
+application {
+    mainClass = 'um.lpm.rri.npc.lwjgl3.Lwjgl3Launcher'
+}
+
+dependencies {
+    implementation "com.badlogicgames.gdx:gdx-backend-lwjgl3:$gdxVersion"
+    implementation "com.badlogicgames.gdx:gdx-platform:$gdxVersion:natives-desktop"
+    implementation "com.badlogicgames.gdx:gdx-freetype-platform:$gdxVersion:natives-desktop"
+    implementation project(':core')
+}
+
+def os = System.properties['os.name'].toLowerCase()
+
+tasks.withType(JavaExec).configureEach {
+    workingDir = rootProject.file('assets')
+    if (os.contains('mac')) {
+        jvmArgs += '-XstartOnFirstThread'
+    }
+}
+
+run {
+    setIgnoreExitValue(true)
+}

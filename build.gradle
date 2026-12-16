@@ -1,0 +1,22 @@
+allprojects {
+    apply plugin: 'eclipse'
+    apply plugin: 'idea'
+}
+
+configure(subprojects) {
+    apply plugin: 'java-library'
+    sourceCompatibility = 17
+    compileJava {
+        options.incremental = true
+    }
+}
+
+subprojects {
+    version = '1.0.0'
+    ext.appName = 'npcAvoidance'
+    repositories {
+        mavenCentral()
+    }
+}
+
+eclipse.project.name = 'npcAvoidance-parent'
