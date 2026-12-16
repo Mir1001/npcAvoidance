@@ -30,9 +30,12 @@ Vodja pušča sled. Sledilci lovijo točko tik pred njim. Ovire stojijo. Notranj
 
 ## Video
 
-Kratek posnetek od zagona do konca (Start/Stop, klik na cilj, Shake, ustavitev) lahko predvajaš neposredno v tem README-ju. GitHub mp4 na svoji vrstici prikaže predvajalnik. Ko je datoteka naložena, zamenjaj vrstico spodaj z njenim URL-jem:
+Posnetek je v [`doc/examplerun.mp4`](doc/examplerun.mp4) (izvor `doc/examplerun.mov`). Povezava na datoteko v repozitoriju, tudi `raw`, se v README-ju ne predvaja. GitHub predvajalnik prikaže samo pri naslovu, ki ga dobiš, ko video povlečeš v urejevalnik na spletu.
 
-`VIDEO`
+1. Odpri ta README na GitHubu in klikni svinčnik.
+2. Povleci `doc/examplerun.mp4` v besedilo. Datoteka je pod 10 MB, kar je meja brezplačnega računa.
+3. GitHub vstavi naslov oblike `https://github.com/user-attachments/assets/...`. Pustí ga na svoji vrstici, brez `<video>` in brez `raw`.
+4. Shrani.
 
 ## Viri
 
